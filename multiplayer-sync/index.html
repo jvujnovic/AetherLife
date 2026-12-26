@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://aetherlife.net; style-src 'self'; base-uri 'self'; form-action 'none';" />
   <title>Real-Time Multiplayer MTG Life Counter Sync | AetherLife</title>
-  <meta name="description" content="Sync MTG Commander pods across 2–6 Android and iOS phones with a QR code or 6-digit PIN — free, no account, and no subscription required." />
+  <meta name="description" content="Sync MTG Commander pods across 2–6 Android and iOS phones with a QR code or 6-digit PIN — free to use with no account required." />
   <link rel="canonical" href="https://aetherlife.net/multiplayer-sync/" />
   <link rel="icon" type="image/png" href="/favicon.png" />
   <link rel="stylesheet" href="/styles.css" />
@@ -13,34 +13,34 @@
   <meta property="og:site_name" content="AetherLife" />
   <meta property="og:url" content="https://aetherlife.net/multiplayer-sync/" />
   <meta property="og:title" content="Real-Time Multiplayer MTG Life Counter Sync | AetherLife" />
-  <meta property="og:description" content="Connect up to 6 Android and iOS phones at your Commander table using a QR code or 6-digit PIN. Zero login required." />
-  <meta property="og:image" content="https://aetherlife.net/icon.png" />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:description" content="Connect 2–6 Android and iOS phones at your Commander table using a QR code or 6-digit PIN. Zero login required." />
+  <meta property="og:image" content="https://aetherlife.net/assets/og-banner.png" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Real-Time Multiplayer MTG Life Counter Sync | AetherLife" />
   <meta name="twitter:description" content="Cross-platform MTG life counter sync for Commander pods via QR code or 6-digit PIN. No account required." />
-  <meta name="twitter:image" content="https://aetherlife.net/icon.png" />
+  <meta name="twitter:image" content="https://aetherlife.net/assets/og-banner.png" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "name": "AetherLife — MTG Life Counter",
     "@id": "https://aetherlife.net/#app",
+    "name": "AetherLife — MTG Life Counter",
     "applicationCategory": "GameApplication",
     "operatingSystem": "Android, iOS",
     "softwareVersion": "1.4.3",
-    "url": "https://aetherlife.net/multiplayer-sync/",
+    "url": "https://aetherlife.net/",
     "downloadUrl": [
       "https://play.google.com/store/apps/details?id=com.atrescode.life",
       "https://apps.apple.com/app/id6745836468"
     ],
-    "image": "https://aetherlife.net/icon.png",
+    "image": "https://aetherlife.net/assets/og-banner.png",
     "description": "Free cross-platform Magic: The Gathering multiplayer life counter syncing 2–6 Android and iOS phones via QR code or 6-digit PIN with no account required.",
     "inLanguage": ["en", "es", "de", "fr", "it", "pt", "ja"],
     "offers": {
       "@type": "Offer",
       "price": "0",
       "priceCurrency": "USD",
-      "description": "Free ad-supported app with an optional one-time Remove Ads purchase on Android — no subscription or account required."
+      "description": "Free to download and use with light ads and optional upgrades, including a one-time Remove Ads purchase on Android."
     },
     "author": {
       "@type": "Organization",
@@ -54,7 +54,7 @@
     "@context": "https://schema.org",
     "@type": "HowTo",
     "name": "How to sync an MTG Commander pod across multiple phones with AetherLife",
-    "description": "Connect up to 6 Android and iOS phones in real time with no account required using AetherLife's QR code or 6-digit room PIN.",
+    "description": "Connect 2 to 6 Android and iOS phones in real time with no account required using AetherLife's QR code or 6-digit room PIN.",
     "step": [
       {
         "@type": "HowToStep",
@@ -131,22 +131,22 @@
 
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="/">
-        <img src="/icon.png" alt="" width="36" height="36" />
-        <span>AetherLife</span>
+      <a class="brand" href="/" aria-label="AetherLife home">
+        <img src="/icon.png" alt="" width="32" height="32" />
+        <span class="brand-wordmark" aria-hidden="true">AetherLife</span>
       </a>
       <nav class="site-nav" aria-label="Primary">
         <ul>
           <li><a href="/">Overview</a></li>
-          <li><a href="/multiplayer-sync/" aria-current="page">Multiplayer Sync</a></li>
-          <li><a href="/commander-life-counter/">Commander (EDH)</a></li>
-          <li><a href="/faq/">FAQ &amp; Changelog</a></li>
+          <li><a href="/multiplayer-sync/" aria-current="page">Multiplayer</a></li>
+          <li><a href="/commander-life-counter/">Commander</a></li>
+          <li><a href="/faq/">FAQ</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main-content" tabindex="-1">
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <ol>
         <li><a href="/">Home</a></li>
@@ -154,15 +154,44 @@
       </ol>
     </nav>
 
-    <section class="hero" aria-labelledby="main-content">
-      <span class="eyebrow">Cross-Platform Table Sync • Android &amp; iOS</span>
-      <h1 id="main-content" tabindex="-1">MTG Life Counter That Syncs Across Multiple Phones</h1>
-      <p class="hero-subtitle">
-        Tired of crowding four players around one tiny phone screen or reaching across the table to tap your life total? AetherLife connects 2–6 Android and iOS devices in real time so every player controls their own seat while seeing the whole pod live — free, with no account required.
-      </p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.atrescode.life" target="_blank" rel="noopener">Get on Google Play</a>
-        <a class="btn" href="https://apps.apple.com/app/id6745836468" target="_blank" rel="noopener">Download on App Store</a>
+    <section class="hero hero-split" aria-labelledby="mp-hero-title">
+      <div>
+        <span class="eyebrow">Android &amp; iOS &bull; Live Sync</span>
+        <h1 id="mp-hero-title">MTG Life Counter That Syncs Across Multiple Phones</h1>
+        <p class="hero-subtitle">
+          Tired of crowding four players around one tiny phone screen or reaching across the table to tap your life total? AetherLife connects 2–6 Android and iOS devices in real time so every player controls their own seat while seeing the whole pod live — free to use, with no account required.
+        </p>
+        <div class="cta-row">
+          <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.atrescode.life" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M3.609 1.814L13.793 12 3.61 22.186a2.002 2.002 0 0 1-.61-1.442V3.256c0-.54.223-1.048.61-1.442zM14.854 13.06l2.915 2.915-11.45 6.442 8.535-9.357zm2.915-5.035L14.854 10.94 6.319 1.583l11.45 6.442zm1.096 1.096l3.528 1.984a1.764 1.764 0 0 1 0 3.084l-3.528 1.984-2.18-2.18 2.18-2.868z"/>
+            </svg>
+            <span class="store-badge-text">
+              <span class="store-badge-eyebrow">Get it on</span>
+              <span class="store-badge-name">Google Play</span>
+            </span>
+          </a>
+          <a class="store-badge" href="https://apps.apple.com/app/id6745836468" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.61-.75 1.04-1.8 0.92-2.85-.9.04-1.99.6-2.64 1.35-.57.65-1.07 1.7-0.93 2.73 1.01.08 2.04-.49 2.65-1.23"/>
+            </svg>
+            <span class="store-badge-text">
+              <span class="store-badge-eyebrow">Download on the</span>
+              <span class="store-badge-name">App Store</span>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="phone-stack">
+          <div class="phone-frame phone-primary">
+            <img src="/assets/screenshots/02_mp_live.webp" alt="Live 4-player synced multiplayer match on AetherLife" width="640" height="1342" fetchpriority="high" />
+          </div>
+          <div class="phone-frame phone-secondary">
+            <img src="/assets/screenshots/05_mp_qr_lobby.webp" alt="Multiplayer lobby QR code and 6-digit PIN dialog" width="640" height="1342" />
+          </div>
+        </div>
       </div>
     </section>
 
@@ -187,34 +216,36 @@
       </ol>
     </section>
 
+    <hr class="wubrg-rule" aria-hidden="true" />
+
     <section class="section" aria-labelledby="synced-state-heading">
       <div class="section-intro">
         <h2 id="synced-state-heading">What Stays Synchronized in Real Time</h2>
         <p>Every phone sees the exact same game, kept fast, responsive, and reliable throughout your game night with instant real-time sync.</p>
       </div>
 
-      <div class="grid">
-        <article class="card">
+      <div class="hairline-grid">
+        <article class="hairline-item">
           <h3>Life Totals &amp; Opponent Overview</h3>
           <p>Your own board occupies the spacious primary area on your device while larger opponent cards stay visible at the top with clear stats, tokens, and a threat bar so you always know who is low, eliminated, or leading.</p>
         </article>
-        <article class="card">
+        <article class="hairline-item">
           <h3>Commander Damage Badges &amp; Tax</h3>
           <p>See incoming commander damage badges right on your board, log damage from every opponent separately, track your commander tax (+2/+4/+6), and let automatic elimination flag lethal 21 commander damage or 0 life.</p>
         </article>
-        <article class="card">
+        <article class="hairline-item">
           <h3>Poison, Counters &amp; Tokens</h3>
           <p>Sync poison (auto-eliminating at 10 counters), energy, experience, treasure, clue, blood, and food tokens/counters alongside Scryfall card-art playmats so every seat looks distinct across phones.</p>
         </article>
-        <article class="card">
+        <article class="hairline-item">
           <h3>Seat Readiness &amp; Automatic Reconnect</h3>
           <p>Live seat readiness indicators in the lobby show who is ready for the next game versus still viewing the post-game recap, and seamless automatic reconnection brings players straight back to their table when switching apps.</p>
         </article>
-        <article class="card">
+        <article class="hairline-item">
           <h3>Uninterrupted Post-Match Recap &amp; Rematch Lock</h3>
           <p>When a match ends, guests finish reviewing the victory recap at their own pace even after the host returns to the lobby. The host sees a live ready counter (e.g., <em>3/4 in lobby</em>) before starting a clean rematch.</p>
         </article>
-        <article class="card">
+        <article class="hairline-item">
           <h3>Per-Room Stats, Decks &amp; Rulings</h3>
           <p>Every synced game saves automatically to both the shared room leaderboard and your local history with <strong>All | Local | Multiplayer</strong> filters — while keeping your saved local player list clean. Plus, import Moxfield decks and look up Scryfall rulings right inside the app.</p>
         </article>
@@ -223,16 +254,15 @@
 
     <section class="section" aria-labelledby="free-mp-heading">
       <div class="callout">
-        <span class="eyebrow">Android &amp; iOS • Zero Sign-Up</span>
-        <h2 id="free-mp-heading">Free to Host &amp; Join — No Account or Subscription Required</h2>
+        <span class="eyebrow">Android &amp; iOS &bull; Zero Sign-Up</span>
+        <h2 id="free-mp-heading">Free to Host &amp; Join — No Account Needed</h2>
         <p>
-          Hosting and joining multiplayer rooms in AetherLife is free for everyone across Android and iOS (ad-supported, no subscription required). On Android (Google Play), an optional one-time <strong>Remove Ads</strong> purchase in Settings permanently removes ads on your Google Play account.
+          Hosting and joining multiplayer rooms in AetherLife is free for everyone across Android and iOS (supported by light ads, with optional upgrades like one-time Remove Ads on Android). Prefer offline play only? Check out our <a href="/commander-life-counter/">single-device Commander (EDH) mode</a> or read the <a href="/faq/">full FAQ</a>.
         </p>
-        <p>Prefer offline play only? Check out our <a href="/commander-life-counter/">single-device Commander (EDH) mode</a> or read the <a href="/faq/">full FAQ</a>.</p>
       </div>
     </section>
 
-    <section class="section accordion" aria-labelledby="mp-faq-heading">
+    <section class="section accordion reading-col" aria-labelledby="mp-faq-heading">
       <div class="section-intro">
         <h2 id="mp-faq-heading">Multiplayer Sync FAQ</h2>
       </div>
@@ -273,12 +303,28 @@
       </details>
     </section>
 
-    <section class="section callout" aria-labelledby="mp-cta-heading">
+    <section class="section callout callout-center" aria-labelledby="mp-cta-heading">
       <h2 id="mp-cta-heading">Host Your Next Commander Pod in Seconds</h2>
-      <p>Download AetherLife free on Android or iOS — connect up to 6 phones with a QR code or PIN, no account needed.</p>
+      <p>Download AetherLife free on Android or iOS — connect 2–6 phones with a QR code or PIN, no account needed.</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.atrescode.life" target="_blank" rel="noopener">Get on Google Play</a>
-        <a class="btn" href="https://apps.apple.com/app/id6745836468" target="_blank" rel="noopener">Download on App Store</a>
+        <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.atrescode.life" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M3.609 1.814L13.793 12 3.61 22.186a2.002 2.002 0 0 1-.61-1.442V3.256c0-.54.223-1.048.61-1.442zM14.854 13.06l2.915 2.915-11.45 6.442 8.535-9.357zm2.915-5.035L14.854 10.94 6.319 1.583l11.45 6.442zm1.096 1.096l3.528 1.984a1.764 1.764 0 0 1 0 3.084l-3.528 1.984-2.18-2.18 2.18-2.868z"/>
+          </svg>
+          <span class="store-badge-text">
+            <span class="store-badge-eyebrow">Get it on</span>
+            <span class="store-badge-name">Google Play</span>
+          </span>
+        </a>
+        <a class="store-badge" href="https://apps.apple.com/app/id6745836468" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.61-.75 1.04-1.8 0.92-2.85-.9.04-1.99.6-2.64 1.35-.57.65-1.07 1.7-0.93 2.73 1.01.08 2.04-.49 2.65-1.23"/>
+          </svg>
+          <span class="store-badge-text">
+            <span class="store-badge-eyebrow">Download on the</span>
+            <span class="store-badge-name">App Store</span>
+          </span>
+        </a>
       </div>
     </section>
   </main>

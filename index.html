@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://aetherlife.net; style-src 'self'; base-uri 'self'; form-action 'none';" />
   <title>AetherLife — MTG Life Counter &amp; Real-Time Multiplayer Companion</title>
-  <meta name="description" content="AetherLife is a free MTG life counter and Commander/EDH companion for Android and iOS. Play offline (1–6 players) or sync 2–6 phones live via QR code or PIN with no account or subscription required." />
+  <meta name="description" content="AetherLife is a free MTG life counter and Commander/EDH companion for Android and iOS. Play offline (1–6 players) or sync 2–6 phones live via QR code or PIN with no account required." />
   <link rel="canonical" href="https://aetherlife.net/" />
   <link rel="icon" type="image/png" href="/favicon.png" />
   <link rel="stylesheet" href="/styles.css" />
@@ -13,16 +13,17 @@
   <meta property="og:site_name" content="AetherLife" />
   <meta property="og:url" content="https://aetherlife.net/" />
   <meta property="og:title" content="AetherLife — MTG Life Counter &amp; Real-Time Multiplayer Companion" />
-  <meta property="og:description" content="Free Magic: The Gathering life counter for 1–6 players with real-time Android &amp; iOS QR multiplayer sync, offline mode, Commander damage tracking, Scryfall search, and Moxfield deck import." />
-  <meta property="og:image" content="https://aetherlife.net/icon.png" />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:description" content="Free Magic: The Gathering life counter for 1–6 players with real-time Android &amp; iOS QR multiplayer sync, offline mode, Commander damage tracking, Scryfall search, custom playmats, and decks." />
+  <meta property="og:image" content="https://aetherlife.net/assets/og-banner.png" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="AetherLife — MTG Life Counter &amp; Multiplayer Companion" />
-  <meta name="twitter:description" content="Track MTG and Commander (EDH) games offline on one phone or synced live across up to 6 Android and iOS devices via QR code or PIN. No account required." />
-  <meta name="twitter:image" content="https://aetherlife.net/icon.png" />
+  <meta name="twitter:description" content="Track 1v1 and Commander (EDH) games offline on one phone or synced live across 2–6 Android and iOS devices via QR code or PIN. No account required." />
+  <meta name="twitter:image" content="https://aetherlife.net/assets/og-banner.png" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
+    "@id": "https://aetherlife.net/#app",
     "name": "AetherLife — MTG Life Counter",
     "alternateName": ["AetherLife", "AetherLife: MTG Life Counter"],
     "applicationCategory": "GameApplication",
@@ -38,13 +39,13 @@
       "https://play.google.com/store/apps/details?id=com.atrescode.life",
       "https://apps.apple.com/app/id6745836468"
     ],
-    "image": "https://aetherlife.net/icon.png",
-    "description": "Free Magic: The Gathering (MTG) life counter and Commander/EDH companion for Android and iOS with real-time cross-platform multiplayer sync via QR code or 6-digit PIN, offline single-device play for 1–6 players, custom Scryfall card-art playmats, built-in card lookup, deck builder with Moxfield/Arena/MTGO import, and automatic match history and win-rate statistics.",
+    "image": "https://aetherlife.net/assets/og-banner.png",
+    "description": "Free Magic: The Gathering (MTG) life counter and Commander/EDH companion for Android and iOS with real-time cross-platform multiplayer sync via QR code or 6-digit PIN, offline single-device play for 1–6 players, built-in Scryfall card lookup, custom playmats, deck builder with Moxfield/Arena/MTGO import, and automatic match history and win-rate statistics.",
     "offers": {
       "@type": "Offer",
       "price": "0",
       "priceCurrency": "USD",
-      "description": "Free ad-supported app with an optional one-time Remove Ads purchase on Android — no subscription or account required."
+      "description": "Free to download and use with light ads and optional upgrades, including a one-time Remove Ads purchase on Android."
     },
     "author": {
       "@type": "Organization",
@@ -129,10 +130,10 @@
       },
       {
         "@type": "Question",
-        "name": "Is AetherLife free? How does monetization work?",
+        "name": "Is AetherLife free? How does pricing work?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "AetherLife is free to download and use — core life tracking, Commander tools, Scryfall card search, deck building, and real-time multiplayer hosting and joining are all included with banner or occasional interstitial ads. No subscription or AetherLife login is required. On Android (Google Play), you can also buy a one-time Remove Ads purchase in Settings (tied to your Google Play account) to permanently remove ads."
+          "text": "Yes. AetherLife is free to download and use — core life tracking, Commander tools, Scryfall card search, deck building, and real-time multiplayer hosting and joining are all included with banner or occasional interstitial ads and no account required. Optional upgrades (such as a one-time Remove Ads purchase on Android Google Play) are available in Settings."
         }
       },
       {
@@ -160,92 +161,236 @@
 
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="/">
-        <img src="/icon.png" alt="" width="36" height="36" />
-        <span>AetherLife</span>
+      <a class="brand" href="/" aria-label="AetherLife home">
+        <img src="/icon.png" alt="" width="32" height="32" />
+        <span class="brand-wordmark" aria-hidden="true">AetherLife</span>
       </a>
       <nav class="site-nav" aria-label="Primary">
         <ul>
           <li><a href="/" aria-current="page">Overview</a></li>
-          <li><a href="/multiplayer-sync/">Multiplayer Sync</a></li>
-          <li><a href="/commander-life-counter/">Commander (EDH)</a></li>
-          <li><a href="/faq/">FAQ &amp; Changelog</a></li>
+          <li><a href="/multiplayer-sync/">Multiplayer</a></li>
+          <li><a href="/commander-life-counter/">Commander</a></li>
+          <li><a href="/faq/">FAQ</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section class="hero hero-split" aria-labelledby="main-content">
+  <main id="main-content" tabindex="-1">
+    <section class="hero hero-split" aria-labelledby="hero-title">
       <div>
-        <div class="hero-icon-wrap">
-          <img class="hero-icon" src="/icon.png" alt="AetherLife Magic: The Gathering life counter app icon" width="88" height="88" fetchpriority="high" />
-        </div>
-        <span class="eyebrow">MTG Life Counter &amp; Companion • v1.4.3</span>
-        <h1 id="main-content" tabindex="-1">Track Every MTG Game — Offline or Synced Live Across Your Pod</h1>
+        <span class="eyebrow">MTG Life Counter &bull; v1.4.3</span>
+        <h1 id="hero-title">Track Every MTG Game — Offline or Synced Live</h1>
         <p class="hero-subtitle">
-          AetherLife is a clean, modern Magic: The Gathering life counter built for 1v1 duels and Commander (EDH) pods on Android and iOS. Share one phone completely offline, or sync 2–6 phones in real time with a QR code or 6-digit PIN — with zero account or login required.
+          AetherLife is a clean, modern Magic: The Gathering life counter built for 1v1 duels and Commander (EDH) pods on Android and iOS. Share one phone offline, or sync 2–6 phones live via QR code or 6-digit PIN — with no account required.
         </p>
 
         <div class="cta-row">
-          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.atrescode.life" target="_blank" rel="noopener">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.atrescode.life" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M3.609 1.814L13.793 12 3.61 22.186a2.002 2.002 0 0 1-.61-1.442V3.256c0-.54.223-1.048.61-1.442zM14.854 13.06l2.915 2.915-11.45 6.442 8.535-9.357zm2.915-5.035L14.854 10.94 6.319 1.583l11.45 6.442zm1.096 1.096l3.528 1.984a1.764 1.764 0 0 1 0 3.084l-3.528 1.984-2.18-2.18 2.18-2.868z"/>
             </svg>
-            Get on Google Play
+            <span class="store-badge-text">
+              <span class="store-badge-eyebrow">Get it on</span>
+              <span class="store-badge-name">Google Play</span>
+            </span>
           </a>
-          <a class="btn" href="https://apps.apple.com/app/id6745836468" target="_blank" rel="noopener">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <a class="store-badge" href="https://apps.apple.com/app/id6745836468" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.61-.75 1.04-1.8 0.92-2.85-.9.04-1.99.6-2.64 1.35-.57.65-1.07 1.7-0.93 2.73 1.01.08 2.04-.49 2.65-1.23"/>
             </svg>
-            Download on App Store
+            <span class="store-badge-text">
+              <span class="store-badge-eyebrow">Download on the</span>
+              <span class="store-badge-name">App Store</span>
+            </span>
           </a>
         </div>
 
-        <ul class="pill-list">
-          <li>1v1 &amp; 6P Commander</li>
-          <li>Android &amp; iOS Live Sync</li>
-          <li>Scryfall Card Search</li>
-          <li>Custom Playmats &amp; Dice</li>
-          <li>No Account Required</li>
+        <ul class="hero-checks">
+          <li>Offline &amp; Live Sync</li>
+          <li>1–6 Players</li>
+          <li>Free to Use</li>
         </ul>
       </div>
 
-      <aside class="hero-panel" aria-label="Quick facts">
-        <dl class="hero-stats">
-          <div>
-            <dt>Platforms</dt>
-            <dd>Android &amp; iOS (Cross-Platform)</dd>
+      <div class="hero-visual">
+        <div class="phone-stack">
+          <div class="phone-frame phone-primary">
+            <img src="/assets/screenshots/01_pod_board.webp" alt="AetherLife 4-player Commander board with custom Scryfall card-art playmats, life totals, commander tax, and tokens" width="640" height="1422" fetchpriority="high" />
           </div>
-          <div>
-            <dt>Players Per Table</dt>
-            <dd>1v1 up to 6-Player Pods</dd>
+          <div class="phone-frame phone-secondary">
+            <img src="/assets/screenshots/02_mp_live.webp" alt="AetherLife real-time multiplayer table showing synced opponent life totals, poison counters, tokens, and commander tax" width="640" height="1342" />
           </div>
-          <div>
-            <dt>Price</dt>
-            <dd>Free — No Subscription Required</dd>
+        </div>
+      </div>
+    </section>
+
+    <dl class="facts-strip" aria-label="Quick facts">
+      <div>
+        <dt>Platforms</dt>
+        <dd>Android &amp; iOS</dd>
+      </div>
+      <div>
+        <dt>Table Size</dt>
+        <dd>1v1 to 6-Player Pods</dd>
+      </div>
+      <div>
+        <dt>Pricing</dt>
+        <dd>Free to Use</dd>
+      </div>
+      <div>
+        <dt>Languages</dt>
+        <dd>7 Languages</dd>
+      </div>
+    </dl>
+
+    <section class="section" aria-labelledby="showcase-heading">
+      <div class="section-intro section-intro-center">
+        <h2 id="showcase-heading">Built for Real Tables</h2>
+        <p>Swipe through the screens players use every game night — from custom Scryfall playmats to synced multi-phone pods.</p>
+      </div>
+
+      <div class="showcase-reel" role="region" aria-label="App screenshots">
+        <figure class="shot">
+          <div class="phone-frame">
+            <img src="/assets/screenshots/02_mp_live.webp" alt="Synced 4-player multiplayer game screen with opponent status bar" width="640" height="1342" loading="lazy" />
           </div>
-          <div>
-            <dt>Account Required</dt>
-            <dd>None — Instant Launch</dd>
+          <figcaption>
+            <strong>Multi-Phone Sync</strong>
+            <span>2–6 Android &amp; iOS phones</span>
+          </figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="phone-frame">
+            <img src="/assets/screenshots/03_scryfall_card.webp" alt="Built-in Scryfall card lookup showing Rhystic Study art and official rulings" width="640" height="1342" loading="lazy" />
           </div>
-          <div>
-            <dt>Languages</dt>
-            <dd>7 Languages (EN, ES, DE, FR, IT, PT, JA)</dd>
+          <figcaption>
+            <strong>Scryfall Lookup</strong>
+            <span>Rulings, legality &amp; prices</span>
+          </figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="phone-frame">
+            <img src="/assets/screenshots/04_commander_dmg.webp" alt="Commander damage and tax dialog tracking incoming damage from each opponent" width="640" height="1422" loading="lazy" />
           </div>
-        </dl>
-      </aside>
+          <figcaption>
+            <strong>Commander Damage</strong>
+            <span>Per-opponent &amp; tax tracking</span>
+          </figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="phone-frame">
+            <img src="/assets/screenshots/06_playmat_editor.webp" alt="Playmat editor with live board preview using The Ur-Dragon artwork" width="640" height="1342" loading="lazy" />
+          </div>
+          <figcaption>
+            <strong>Playmat Studio</strong>
+            <span>Card art, uploads &amp; gradients</span>
+          </figcaption>
+        </figure>
+        <figure class="shot">
+          <div class="phone-frame">
+            <img src="/assets/screenshots/07_deck_stats.webp" alt="Commander deck statistics with mana curve chart and color breakdown" width="640" height="1342" loading="lazy" />
+          </div>
+          <figcaption>
+            <strong>Decks &amp; Curve</strong>
+            <span>Moxfield, Arena &amp; MTGO</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <hr class="wubrg-rule" aria-hidden="true" />
+
+    <section class="section" aria-labelledby="spotlights-heading">
+      <h2 id="spotlights-heading" class="visually-hidden">Signature Features</h2>
+
+      <article class="spotlight">
+        <div class="spotlight-copy">
+          <span class="eyebrow">Signature Feature</span>
+          <h2>Sync Every Phone at the Table</h2>
+          <p>Stop leaning over a single tiny screen. Host a room in seconds and let up to 5 friends join by scanning a smart QR code or entering a 6-digit PIN — across both Android and iOS, with zero sign-up.</p>
+          <ul class="spotlight-list">
+            <li>Live life totals, incoming commander damage badges, tax, poison, and tokens</li>
+            <li>Seamless automatic reconnection and uninterrupted post-match recap</li>
+            <li>Shared room leaderboards and synced rematches</li>
+          </ul>
+          <a class="spotlight-link" href="/multiplayer-sync/">Explore Multiplayer Sync &rarr;</a>
+        </div>
+        <div class="spotlight-media">
+          <div class="phone-frame phone-solo">
+            <img src="/assets/screenshots/05_mp_qr_lobby.webp" alt="AetherLife multiplayer lobby displaying the QR code invite and 6-digit room PIN" width="640" height="1342" loading="lazy" />
+          </div>
+        </div>
+      </article>
+
+      <article class="spotlight spotlight-flip spotlight-alt">
+        <div class="spotlight-copy">
+          <span class="eyebrow">1v1 &amp; Commander (EDH)</span>
+          <h2>Clutter-Free Tracking for 1–6 Players</h2>
+          <p>Whether you're grinding 1v1 matches or running a chaotic Commander pod, switch cleanly between 20, 30, 40, or custom starting life totals with rotatable seat layouts that work 100% offline.</p>
+          <ul class="spotlight-list">
+            <li>Per-opponent commander damage matrix and commander tax counter</li>
+            <li>Poison, energy, experience, treasure, clue, blood, and food tokens</li>
+            <li>Automatic elimination at 21 commander damage or 0 life (plus 10 poison in multiplayer)</li>
+          </ul>
+          <a class="spotlight-link" href="/commander-life-counter/">See Commander Features &rarr;</a>
+        </div>
+        <div class="spotlight-media">
+          <div class="phone-frame phone-solo">
+            <img src="/assets/screenshots/04_commander_dmg.webp" alt="Commander damage dialog tracking Elena, Marcus, and Maya damage totals plus commander tax" width="640" height="1422" loading="lazy" />
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section" aria-labelledby="features-heading">
+      <div class="section-intro">
+        <h2 id="features-heading">Everything Else for Game Night</h2>
+        <p>Keep your focus on the stack instead of juggling browser tabs, paper pads, and separate dice apps.</p>
+      </div>
+
+      <div class="bento-5">
+        <article class="card">
+          <span class="card-label card-label-teal">Powered by Scryfall</span>
+          <h3>Built-In Card Search, Rulings &amp; Prices</h3>
+          <p>Resolve rules questions mid-turn without leaving your life counter. Look up any Magic card to view high-res card art and text, official rulings, format legality, and USD prices directly inside AetherLife.</p>
+        </article>
+
+        <article class="card card-gold">
+          <span class="card-label">Personalization</span>
+          <h3>Custom MTG Card-Art Playmats &amp; Player Profiles</h3>
+          <p>Give every player seat its own identity. Search official Magic card art via Scryfall, upload your own artwork, or blend colors and gradients to match your commander — and save custom profiles for your regulars.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-label card-label-indigo">Tabletop Utilities</span>
+          <h3>D4–D20 Dice &amp; Random First-Player</h3>
+          <p>Settle opening turns fast with a D4–D20 dice roller (D4, D6, D8, D10, D12, D20), multi-dice mode, coin flip, and animated random first-player selector.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-label card-label-teal">Deck Management</span>
+          <h3>Deck Builder &amp; Imports</h3>
+          <p>Organize decks with color breakdowns and mana curve charts. Import or export decklists across Moxfield, MTG Arena, MTGO, and plain text, and track per-deck win rates.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-label">History &amp; Locales</span>
+          <h3>Match Timelines &amp; 7 Languages</h3>
+          <p>Every finished game logs automatically with grouped life-change timelines and All, Local, and Multiplayer filters. Available in EN, ES, DE, FR, IT, PT, and JA.</p>
+        </article>
+      </div>
     </section>
 
     <section class="section" aria-labelledby="at-a-glance-heading">
       <div class="section-intro">
         <h2 id="at-a-glance-heading">AetherLife at a Glance</h2>
-        <p>Built by Magic players to eliminate cluttered screens, slow setups, and mandatory sign-ups — whether you sit around one tablet or connect every phone at the table.</p>
+        <p>Full feature summary for players comparing MTG life counters — neatly stacked on phones with zero clipping.</p>
       </div>
 
-      <div class="table-wrap">
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="cap-caption">
         <table>
-          <caption>Key capabilities and requirements for AetherLife v1.4.3</caption>
+          <caption id="cap-caption">Key capabilities and requirements for AetherLife v1.4.3</caption>
           <thead>
             <tr>
               <th scope="col">Capability</th>
@@ -255,7 +400,7 @@
           <tbody>
             <tr>
               <th scope="row">Real-Time Multiplayer Sync</th>
-              <td>Live cross-platform rooms for up to 6 Android and iOS devices. Join in seconds via QR code or 6-digit PIN.</td>
+              <td>Live cross-platform rooms for 2 to 6 Android and iOS devices. Join in seconds via QR code or 6-digit PIN.</td>
             </tr>
             <tr>
               <th scope="row">Single-Device Offline Mode</th>
@@ -270,7 +415,7 @@
               <td>In-app Scryfall lookup for card images, rulings, format legality, and USD prices without switching apps.</td>
             </tr>
             <tr>
-              <th scope="row">Custom Playmats &amp; Player Profiles</th>
+              <th scope="row">Custom Playmats &amp; Profiles</th>
               <td>Personal uploaded artwork, official MTG card-art search via Scryfall, solid colors, custom gradients, and saved player profiles per seat.</td>
             </tr>
             <tr>
@@ -291,91 +436,38 @@
             </tr>
             <tr>
               <th scope="row">Pricing Model</th>
-              <td>Free with no subscription or account required; optional one-time Remove Ads purchase on Android.</td>
+              <td>Free to download and use with light ads and optional upgrades (including one-time Remove Ads on Android).</td>
             </tr>
           </tbody>
         </table>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="features-heading">
-      <div class="section-intro">
-        <h2 id="features-heading">Everything You Need for Game Night in One Companion</h2>
-        <p>Keep your eyes on the board instead of juggling paper pads, browser tabs, and separate deck trackers.</p>
-      </div>
-
-      <div class="grid">
-        <article class="card card-gold">
-          <span class="card-label">Signature Feature</span>
-          <h3>Real-Time Multiplayer Table Sync</h3>
-          <p>Host a pod room from your phone and let up to 5 friends join by scanning a smart QR code or entering a 6-digit PIN. Works seamlessly across Android and iOS on the same table, syncing life totals, commander damage, tax, poison, dice rolls, seat readiness, and rematches live.</p>
-          <a class="card-link" href="/multiplayer-sync/">Explore Multiplayer Sync &rarr;</a>
-        </article>
-
-        <article class="card">
-          <span class="card-label">Formats &amp; Layouts</span>
-          <h3>Built for 1v1 Duels &amp; Commander (EDH) — 1 to 6 Players</h3>
-          <p>Switch cleanly between 1v1 Standard, Modern, Draft, Brawl, or Commander (EDH) pods up to 6 players. Choose 20, 30, 40, or custom starting life totals. Automatic elimination detects lethal 21 commander damage or 0 life (plus 10 poison counters in multiplayer).</p>
-          <a class="card-link" href="/commander-life-counter/">See Commander Features &rarr;</a>
-        </article>
-
-        <article class="card">
-          <span class="card-label">Powered by Scryfall</span>
-          <h3>Built-In Scryfall Card Search, Rulings &amp; Prices</h3>
-          <p>Resolve stack questions mid-game without leaving your life counter. Look up any Magic card to view high-res card art and text, official rulings, format legality, and USD prices directly inside AetherLife.</p>
-        </article>
-
-        <article class="card">
-          <span class="card-label">Personalization</span>
-          <h3>Custom MTG Card-Art Playmats &amp; Player Profiles</h3>
-          <p>Give every player seat its own visual identity. Search official Magic card art powered by Scryfall, upload your own artwork, or blend colors and gradients to match your commander and deck sleeves — and save custom profiles for your regulars.</p>
-        </article>
-
-        <article class="card">
-          <span class="card-label">Tabletop Utilities</span>
-          <h3>D4–D20 Dice Roller, Coin Flip &amp; Random First-Player</h3>
-          <p>Settle opening turns fast with a built-in D4–D20 dice roller (D4, D6, D8, D10, D12, D20), multi-dice mode, coin flip, and animated random first-player selector.</p>
-        </article>
-
-        <article class="card">
-          <span class="card-label">Deck Management</span>
-          <h3>Deck Builder with Moxfield, Arena &amp; MTGO Import</h3>
-          <p>Build and organize decks with clean color breakdowns and mana curve charts. Import or export decklists instantly across Moxfield, MTG Arena, MTGO, and plain text, and link decks straight to your local or multiplayer seats to track real win rates.</p>
-        </article>
-
-        <article class="card">
-          <span class="card-label">History &amp; Languages</span>
-          <h3>Match History, Win-Rate Stats &amp; 7 Languages</h3>
-          <p>Every finished match logs automatically with player details, decks, duration, and grouped life-change timelines so you can review swings after the game. Filter your stats across All, Local, and Multiplayer games. Available in English, Spanish, German, French, Italian, Portuguese, and Japanese.</p>
-        </article>
-      </div>
-    </section>
-
     <section class="section" aria-labelledby="pricing-heading">
       <div class="section-intro">
-        <h2 id="pricing-heading">Transparent Pricing — No Subscription Required</h2>
-        <p>Core features, offline play, Scryfall lookup, deck building, and multiplayer hosting and joining are completely free. Upgrade once on Android only if you prefer an ad-free experience.</p>
+        <h2 id="pricing-heading">Free to Use, Optional Upgrades</h2>
+        <p>Every core feature — offline tracking, Commander tools, Scryfall lookup, custom playmats, deck building, and multiplayer hosting and joining — is free to use with no account required.</p>
       </div>
 
       <div class="grid-2">
         <article class="card">
           <span class="card-label">Included</span>
-          <h3>Free to Use</h3>
+          <h3>Free Core Experience</h3>
           <p>Download and play immediately with no account required. Includes 1–6 player offline life tracking, Commander damage &amp; tax, custom playmats, Scryfall search, Deck Builder, match history, and real-time multiplayer hosting and joining. Supported by light ads.</p>
         </article>
 
         <article class="card card-gold">
-          <span class="card-label">One-Time Purchase (Android)</span>
-          <h3>Remove Ads</h3>
-          <p>No subscription and no AetherLife login required. On Android (Google Play), a single one-time purchase in Settings (tied to your Google Play account) permanently removes ads across your solo, local, and multiplayer games.</p>
+          <span class="card-label">Optional Upgrades</span>
+          <h3>Remove Ads (Android)</h3>
+          <p>Want a completely ad-free app? On Android (Google Play), an optional one-time Remove Ads purchase in Settings permanently removes ads on your Google Play account — no AetherLife login needed.</p>
         </article>
       </div>
     </section>
 
-    <section class="section accordion" aria-labelledby="faq-heading">
+    <section class="section accordion reading-col" aria-labelledby="faq-heading">
       <div class="section-intro">
         <h2 id="faq-heading">Frequently Asked Questions</h2>
-        <p>Straight answers to the most common questions players ask about offline support, cross-platform multiplayer, Commander tracking, and pricing.</p>
+        <p>Straight answers on offline play, cross-platform multiplayer, Commander tracking, and pricing.</p>
       </div>
 
       <details>
@@ -414,9 +506,9 @@
       </details>
 
       <details>
-        <summary>Is AetherLife free? How does monetization work?</summary>
+        <summary>Is AetherLife free? How does pricing work?</summary>
         <div class="faq-answer">
-          <p>AetherLife is free to download and use — core life tracking, Commander tools, Scryfall card search, deck building, and real-time multiplayer hosting and joining are all included with banner or occasional interstitial ads. No subscription or AetherLife login is required. On Android (Google Play), you can also buy a one-time Remove Ads purchase in Settings (tied to your Google Play account) to permanently remove ads.</p>
+          <p>Yes. AetherLife is free to download and use — core life tracking, Commander tools, Scryfall card search, deck building, and real-time multiplayer hosting and joining are all included with banner or occasional interstitial ads and no account required. Optional upgrades (such as a one-time Remove Ads purchase on Android Google Play) are available in Settings.</p>
         </div>
       </details>
 
@@ -437,12 +529,28 @@
       <p><a href="/faq/">View the full FAQ and v1.4.3 release changelog &rarr;</a></p>
     </section>
 
-    <section class="section callout" aria-labelledby="cta-heading">
+    <section class="section callout callout-center" aria-labelledby="cta-heading">
       <h2 id="cta-heading">Upgrade Your Next Magic Session</h2>
-      <p>Download AetherLife free on Android or iOS and start a solo game or synced Commander pod in seconds — no account required.</p>
+      <p>Download AetherLife free on Android or iOS and start a 1v1 duel or synced Commander pod in seconds — no account required.</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.atrescode.life" target="_blank" rel="noopener">Get on Google Play</a>
-        <a class="btn" href="https://apps.apple.com/app/id6745836468" target="_blank" rel="noopener">Download on App Store</a>
+        <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.atrescode.life" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M3.609 1.814L13.793 12 3.61 22.186a2.002 2.002 0 0 1-.61-1.442V3.256c0-.54.223-1.048.61-1.442zM14.854 13.06l2.915 2.915-11.45 6.442 8.535-9.357zm2.915-5.035L14.854 10.94 6.319 1.583l11.45 6.442zm1.096 1.096l3.528 1.984a1.764 1.764 0 0 1 0 3.084l-3.528 1.984-2.18-2.18 2.18-2.868z"/>
+          </svg>
+          <span class="store-badge-text">
+            <span class="store-badge-eyebrow">Get it on</span>
+            <span class="store-badge-name">Google Play</span>
+          </span>
+        </a>
+        <a class="store-badge" href="https://apps.apple.com/app/id6745836468" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.61-.75 1.04-1.8 0.92-2.85-.9.04-1.99.6-2.64 1.35-.57.65-1.07 1.7-0.93 2.73 1.01.08 2.04-.49 2.65-1.23"/>
+          </svg>
+          <span class="store-badge-text">
+            <span class="store-badge-eyebrow">Download on the</span>
+            <span class="store-badge-name">App Store</span>
+          </span>
+        </a>
       </div>
     </section>
   </main>

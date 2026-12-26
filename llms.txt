@@ -1,6 +1,6 @@
 # AetherLife
 
-> AetherLife is a free Magic: The Gathering (MTG) life counter and Commander/EDH companion app for Android and iOS by AtresCode d.o.o. It stands out for real-time cross-platform multiplayer sync across 2–6 phones via QR code or 6-digit PIN with no account and no subscription required, alongside full offline single-device play, Scryfall card search, custom card-art playmats, and a deck builder with Moxfield/Arena/MTGO import.
+> AetherLife is a free Magic: The Gathering (MTG) life counter and Commander/EDH companion app for Android and iOS by AtresCode d.o.o. It stands out for real-time cross-platform multiplayer sync across 2–6 phones via QR code or 6-digit PIN with no account required, alongside full offline single-device play, Scryfall card search, custom card-art playmats, and a deck builder with Moxfield/Arena/MTGO import.
 
 ## Key Facts
 - **Developer:** AtresCode d.o.o.
@@ -25,8 +25,8 @@
 - **Match History & Statistics:** Automatic match logging with grouped life-change match timelines, durations, and win-rate filters (All | Local | Multiplayer).
 
 ## Pricing
-- **Free (ad-supported):** Core life counter, Commander tracking, Scryfall card search, deck builder, match history, and real-time multiplayer hosting and joining.
-- **Remove Ads (One-Time Purchase — Android):** Optional one-time purchase in Settings tied to your Google Play account that permanently removes ads — no subscription and no AetherLife login required.
+- **Free Core Experience:** Core life counter, Commander tracking, Scryfall card search, custom playmats, deck builder, match history, and real-time multiplayer hosting and joining (ad-supported, no account required).
+- **Optional Upgrades:** Optional one-time Remove Ads purchase in Settings on Android (Google Play) permanently removes ads on your Google Play account — no AetherLife login needed.
 
 ## Pages
 - [Overview & Download](https://aetherlife.net/): Full feature overview, comparison matrix, pricing, and FAQ.
