@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://aetherlife.net; style-src 'self'; base-uri 'self'; form-action 'none';" />
+  <title>MTG Commander (EDH) Life Counter for 1–6 Players | AetherLife</title>
+  <meta name="description" content="Free MTG Commander (EDH) life counter for 1–6 players — offline or QR-synced across Android and iOS, no account required. Playmats, Scryfall rulings &amp; Moxfield decks." />
+  <link rel="canonical" href="https://aetherlife.net/commander-life-counter/" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="stylesheet" href="/styles.css" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="AetherLife" />
+  <meta property="og:url" content="https://aetherlife.net/commander-life-counter/" />
+  <meta property="og:title" content="MTG Commander (EDH) Life Counter for 1–6 Players | AetherLife" />
+  <meta property="og:description" content="Clean EDH life tracker with 1–6 player layouts, commander damage &amp; tax, poison, Scryfall playmats, rulings lookup, and Moxfield deck import." />
+  <meta property="og:image" content="https://aetherlife.net/icon.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="MTG Commander (EDH) Life Counter for 1–6 Players | AetherLife" />
+  <meta name="twitter:description" content="Built for EDH pods: commander damage, tax, poison, card-art playmats, Scryfall search, and win-rate stats." />
+  <meta name="twitter:image" content="https://aetherlife.net/icon.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "AetherLife — MTG Life Counter",
+    "@id": "https://aetherlife.net/#app",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Android, iOS",
+    "softwareVersion": "1.4.3",
+    "url": "https://aetherlife.net/commander-life-counter/",
+    "downloadUrl": [
+      "https://play.google.com/store/apps/details?id=com.atrescode.life",
+      "https://apps.apple.com/app/id6745836468"
+    ],
+    "image": "https://aetherlife.net/icon.png",
+    "description": "Free MTG Commander (EDH) life counter for 1–6 players on Android and iOS with offline play, QR/PIN multiplayer sync, Scryfall card-art playmats, rulings, and Moxfield deck import.",
+    "inLanguage": ["en", "es", "de", "fr", "it", "pt", "ja"],
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "Free ad-supported app with an optional one-time Remove Ads purchase on Android — no subscription or account required."
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "AtresCode d.o.o.",
+      "url": "https://aetherlife.net/"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How many players does AetherLife support for Commander (EDH)?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "AetherLife supports 1 to 6 players with tailored, rotatable seat layouts for 1v1, 3-player, 4-player Commander pods, 5-player pods, and 6-player pods — both offline on a single device and synced live across multiple phones."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does AetherLife automatically detect lethal commander damage and poison?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Each opponent's commander damage is tracked independently, and AetherLife automatically flags elimination when a player reaches 21 lethal commander damage from a single commander or 0 life (plus 10 poison counters in multiplayer rooms)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use official MTG card art as my player playmat?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. You can search MTG card art via Scryfall to set your seat's background playmat, upload your own custom images from your device, or design a solid-color or gradient playmat to match your commander's colors."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I look up MTG card details and rulings during a Commander game?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. AetherLife includes a built-in card lookup tool powered by the Scryfall API so you can view high-res card art and text, official rulings, format legality, and USD prices without leaving the match."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I track win rates for specific Commander decks?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Import decks from Moxfield, MTG Arena, MTGO, or plain text (or build them in-app), assign a deck to your player profile or multiplayer seat, and AetherLife logs match outcomes and win rates automatically."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/">
+        <img src="/icon.png" alt="" width="36" height="36" />
+        <span>AetherLife</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="/">Overview</a></li>
+          <li><a href="/multiplayer-sync/">Multiplayer Sync</a></li>
+          <li><a href="/commander-life-counter/" aria-current="page">Commander (EDH)</a></li>
+          <li><a href="/faq/">FAQ &amp; Changelog</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li aria-current="page">Commander (EDH) Life Counter</li>
+      </ol>
+    </nav>
+
+    <section class="hero" aria-labelledby="main-content">
+      <span class="eyebrow">Built for EDH Pods • 1–6 Players</span>
+      <h1 id="main-content" tabindex="-1">The Commander (EDH) Life Counter Built for Real Tables</h1>
+      <p class="hero-subtitle">
+        Commander games get chaotic fast — three opponents, overlapping combat damage, poison, commander tax, stack rulings, and decks you want to track win rates for. AetherLife puts every EDH tool into one free, uncluttered Android and iOS app — no account and no subscription required. Play completely offline or sync 2–6 phones via QR code or PIN.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.atrescode.life" target="_blank" rel="noopener">Get on Google Play</a>
+        <a class="btn" href="https://apps.apple.com/app/id6745836468" target="_blank" rel="noopener">Download on App Store</a>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="edh-features-heading">
+      <div class="section-intro">
+        <h2 id="edh-features-heading">Designed Around How Commander Pods Actually Play</h2>
+        <p>Start with 40 life in seconds (or choose 20, 30, or any custom total) and rotate every seat naturally around a shared device or let everyone join on their own phone.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <h3>Per-Opponent Commander Damage Matrix</h3>
+          <p>Track commander damage separately from every seat at the table. Automatic elimination flags trigger cleanly the moment someone hits 21 lethal commander damage, keeping the whole table aligned.</p>
+        </article>
+
+        <article class="card">
+          <h3>Commander Tax, Poison &amp; Counters</h3>
+          <p>Keep every board resource visible without tiny menus: commander tax, poison (auto-elimination at 10 counters in multiplayer), energy, experience, treasure, clue, blood, and food tokens/counters.</p>
+        </article>
+
+        <article class="card">
+          <h3>Scryfall Card-Art &amp; Gradient Playmats</h3>
+          <p>Search any Magic card art via Scryfall to give your seat an instant commander backdrop, upload your own artwork from your phone, or style clean colors and gradients per player.</p>
+        </article>
+
+        <article class="card">
+          <h3>In-App Card Details, Rulings &amp; Prices</h3>
+          <p>Check a tricky Commander interaction mid-turn without minimizing the life counter. Powered by Scryfall, you can pull up high-res card art and text, official rulings, format legality, and USD prices in seconds.</p>
+        </article>
+
+        <article class="card">
+          <h3>Deck Manager &amp; Moxfield Import</h3>
+          <p>Import your Commander lists straight from Moxfield, MTG Arena, MTGO, or plain text. Review color distribution breakdowns and mana curve charts, and link decks directly to your seats to track win rates. Plus, roll D4–D20 dice, flip coins, and play in 7 languages.</p>
+        </article>
+
+        <article class="card">
+          <h3>Audit Life Swings with Match Timelines</h3>
+          <p>Did someone take 6 or 8 damage two turns ago? AetherLife automatically logs games with grouped life-change timelines, durations, and win-rate filters across Local and Multiplayer pods.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="table-layouts-heading">
+      <div class="section-intro">
+        <h2 id="table-layouts-heading">One Shared Device or Every Phone Synced</h2>
+        <p>Use whichever setup fits tonight's table — both modes share the same decks, player profiles, playmats, and statistics.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>Comparison of single-device offline mode vs. real-time multiplayer sync in AetherLife</caption>
+          <thead>
+            <tr>
+              <th scope="col">Table Setup</th>
+              <th scope="col">Offline Single Device</th>
+              <th scope="col">Multi-Phone Live Sync</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Internet Required</th>
+              <td>No — 100% offline</td>
+              <td>Yes (lightweight live sync)</td>
+            </tr>
+            <tr>
+              <th scope="row">Supported Seats</th>
+              <td>1 to 6 players on one screen</td>
+              <td>2 to 6 players across Android &amp; iOS</td>
+            </tr>
+            <tr>
+              <th scope="row">Account / Login</th>
+              <td>None</td>
+              <td>None (QR code or 6-digit PIN)</td>
+            </tr>
+            <tr>
+              <th scope="row">Commander Damage, Tax &amp; Poison</th>
+              <td>Included (auto-elimination at 21 dmg / 0 life)</td>
+              <td>Synced live (auto-elimination at 21 dmg / 10 poison / 0 life)</td>
+            </tr>
+            <tr>
+              <th scope="row">Match History &amp; Deck Stats</th>
+              <td>Logged locally with timeline</td>
+              <td>Saved locally + shared room leaderboard</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note"><a href="/multiplayer-sync/">Learn how real-time QR multiplayer sync works &rarr;</a></p>
+    </section>
+
+    <section class="section accordion" aria-labelledby="edh-faq-heading">
+      <div class="section-intro">
+        <h2 id="edh-faq-heading">Commander (EDH) FAQ</h2>
+      </div>
+
+      <details>
+        <summary>How many players does AetherLife support for Commander (EDH)?</summary>
+        <div class="faq-answer">
+          <p>AetherLife supports 1 to 6 players with tailored, rotatable seat layouts for 1v1, 3-player, 4-player Commander pods, 5-player pods, and 6-player pods — both offline on a single device and synced live across multiple phones.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Does AetherLife automatically detect lethal commander damage and poison?</summary>
+        <div class="faq-answer">
+          <p>Yes. Each opponent's commander damage is tracked independently, and AetherLife automatically flags elimination when a player reaches 21 lethal commander damage from a single commander or 0 life (plus 10 poison counters in multiplayer rooms).</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Can I use official MTG card art as my player playmat?</summary>
+        <div class="faq-answer">
+          <p>Yes. You can search MTG card art via Scryfall to set your seat's background playmat, upload your own custom images from your device, or design a solid-color or gradient playmat to match your commander's colors.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Can I look up MTG card details and rulings during a Commander game?</summary>
+        <div class="faq-answer">
+          <p>Yes. AetherLife includes a built-in card lookup tool powered by the Scryfall API so you can view high-res card art and text, official rulings, format legality, and USD prices without leaving the match.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Can I track win rates for specific Commander decks?</summary>
+        <div class="faq-answer">
+          <p>Yes. Import decks from Moxfield, MTG Arena, MTGO, or plain text (or build them in-app), assign a deck to your player profile or multiplayer seat, and AetherLife logs match outcomes and win rates automatically.</p>
+        </div>
+      </details>
+    </section>
+
+    <section class="section callout" aria-labelledby="edh-cta-heading">
+      <h2 id="edh-cta-heading">Bring AetherLife to Your Next Commander Night</h2>
+      <p>Free on Android and iOS with no account or subscription required — play offline on one screen or sync your pod with a QR code.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.atrescode.life" target="_blank" rel="noopener">Get on Google Play</a>
+        <a class="btn" href="https://apps.apple.com/app/id6745836468" target="_blank" rel="noopener">Download on App Store</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="/">Overview</a></li>
+          <li><a href="/multiplayer-sync/">Multiplayer Sync</a></li>
+          <li><a href="/commander-life-counter/">Commander (EDH)</a></li>
+          <li><a href="/faq/">FAQ &amp; Changelog</a></li>
+          <li><a href="/privacy_policy/">Privacy Policy</a></li>
+          <li><a href="/terms_of_service/">Terms of Service</a></li>
+          <li><a href="mailto:contact@aetherlife.net">Support</a></li>
+        </ul>
+      </nav>
+      <p class="footer-legal">
+        &copy; 2026 AtresCode d.o.o. &bull; AetherLife is an unofficial life tracking app for Magic: The Gathering and is not affiliated with, endorsed by, sponsored by, or specifically approved by Wizards of the Coast LLC. Complies with the <a href="https://company.wizards.com/en/legal/fancontentpolicy" target="_blank" rel="noopener">Wizards of the Coast Fan Content Policy</a>. Card data and images are provided by the <a href="https://scryfall.com/docs/api" target="_blank" rel="noopener">Scryfall API</a>.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
