@@ -7,8 +7,8 @@
   <title>AetherLife — MTG Life Counter &amp; Real-Time Multiplayer Companion</title>
   <meta name="description" content="AetherLife is a free MTG life counter and Commander/EDH companion for Android and iOS. Play offline (1–6 players) or sync 2–6 phones live via QR code or PIN with no account required." />
   <link rel="canonical" href="https://aetherlife.net/" />
-  <link rel="icon" type="image/png" href="/favicon.png" />
-  <link rel="stylesheet" href="/styles.css" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="AetherLife" />
   <meta property="og:url" content="https://aetherlife.net/" />
@@ -60,7 +60,7 @@
       "Commander (EDH) damage matrix, commander tax, poison, energy, experience, treasure, clue, blood, and food tokens/counters",
       "Automatic elimination detection at 21 commander damage or 0 life (plus 10 poison counters in multiplayer)",
       "Built-in Scryfall card search with card images, rulings, format legality, and USD prices",
-      "Custom playmats and player profiles using uploaded artwork, official MTG card art via Scryfall, colors, or gradients",
+      "Custom playmats and player profiles using uploaded artwork, MTG card artwork via Scryfall, colors, or gradients",
       "Tabletop utilities: D4–D20 dice roller (D4, D6, D8, D10, D12, D20), multi-dice mode, coin flip, and random first-player selector",
       "Deck builder with color distribution, mana curve charts, and Moxfield/MTG Arena/MTGO/plain text import and export",
       "Automatic match history with grouped life-change timelines and win-rate statistics filtered by All, Local, or Multiplayer",
@@ -161,16 +161,16 @@
 
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="/" aria-label="AetherLife home">
-        <img src="/icon.png" alt="" width="32" height="32" />
+      <a class="brand" href="index.html" aria-label="AetherLife home">
+        <img src="icon.png" alt="" width="32" height="32" />
         <span class="brand-wordmark" aria-hidden="true">AetherLife</span>
       </a>
       <nav class="site-nav" aria-label="Primary">
         <ul>
-          <li><a href="/" aria-current="page">Overview</a></li>
-          <li><a href="/multiplayer-sync/">Multiplayer</a></li>
-          <li><a href="/commander-life-counter/">Commander</a></li>
-          <li><a href="/faq/">FAQ</a></li>
+          <li><a href="index.html" aria-current="page">Overview</a></li>
+          <li><a href="multiplayer-sync/index.html">Multiplayer</a></li>
+          <li><a href="commander-life-counter/index.html">Commander</a></li>
+          <li><a href="faq/index.html">FAQ</a></li>
         </ul>
       </nav>
     </div>
@@ -216,10 +216,10 @@
       <div class="hero-visual">
         <div class="phone-stack">
           <div class="phone-frame phone-primary">
-            <img src="/assets/screenshots/01_pod_board.webp" alt="AetherLife 4-player Commander board with custom Scryfall card-art playmats, life totals, commander tax, and tokens" width="640" height="1422" fetchpriority="high" />
+            <img src="assets/screenshots/01_pod_board.webp" alt="AetherLife 4-player Commander board with built-in Cinder Rift, Mistwing Coast, Verdant Hollow, and Dreadfen Reach playmats" width="640" height="1422" fetchpriority="high" />
           </div>
           <div class="phone-frame phone-secondary">
-            <img src="/assets/screenshots/02_mp_live.webp" alt="AetherLife real-time multiplayer table showing synced opponent life totals, poison counters, tokens, and commander tax" width="640" height="1342" />
+            <img src="assets/screenshots/02_mp_live.webp" alt="AetherLife live 4-phone multiplayer match where all four seats display custom built-in playmats, life totals, tokens, and tax" width="640" height="1422" />
           </div>
         </div>
       </div>
@@ -247,13 +247,13 @@
     <section class="section" aria-labelledby="showcase-heading">
       <div class="section-intro section-intro-center">
         <h2 id="showcase-heading">Built for Real Tables</h2>
-        <p>Swipe through the screens players use every game night — from custom Scryfall playmats to synced multi-phone pods.</p>
+        <p>Swipe through the screens players use every game night — from custom built-in playmats to synced multi-phone pods.</p>
       </div>
 
       <div class="showcase-reel" role="region" aria-label="App screenshots">
         <figure class="shot">
           <div class="phone-frame">
-            <img src="/assets/screenshots/02_mp_live.webp" alt="Synced 4-player multiplayer game screen with opponent status bar" width="640" height="1342" loading="lazy" />
+            <img src="assets/screenshots/02_mp_live.webp" alt="Synced 4-player multiplayer match with built-in playmats on every player seat" width="640" height="1422" loading="lazy" />
           </div>
           <figcaption>
             <strong>Multi-Phone Sync</strong>
@@ -262,16 +262,16 @@
         </figure>
         <figure class="shot">
           <div class="phone-frame">
-            <img src="/assets/screenshots/03_scryfall_card.webp" alt="Built-in Scryfall card lookup showing Rhystic Study art and official rulings" width="640" height="1342" loading="lazy" />
+            <img src="assets/screenshots/03_scryfall_card.webp" alt="Built-in Scryfall card lookup showing Rhystic Study art and official rulings" width="640" height="1422" loading="lazy" />
           </div>
           <figcaption>
             <strong>Scryfall Lookup</strong>
-            <span>Rulings, legality &amp; prices</span>
+            <span>Rulings &amp; prices via Scryfall</span>
           </figcaption>
         </figure>
         <figure class="shot">
           <div class="phone-frame">
-            <img src="/assets/screenshots/04_commander_dmg.webp" alt="Commander damage and tax dialog tracking incoming damage from each opponent" width="640" height="1422" loading="lazy" />
+            <img src="assets/screenshots/04_commander_dmg.webp" alt="Commander damage and tax dialog tracking incoming damage from each opponent" width="640" height="1422" loading="lazy" />
           </div>
           <figcaption>
             <strong>Commander Damage</strong>
@@ -280,16 +280,16 @@
         </figure>
         <figure class="shot">
           <div class="phone-frame">
-            <img src="/assets/screenshots/06_playmat_editor.webp" alt="Playmat editor with live board preview using The Ur-Dragon artwork" width="640" height="1342" loading="lazy" />
+            <img src="assets/screenshots/06_playmat_editor.webp" alt="Playmat editor with live board preview showing the built-in Verdant Hollow playmat" width="640" height="1422" loading="lazy" />
           </div>
           <figcaption>
             <strong>Playmat Studio</strong>
-            <span>Card art, uploads &amp; gradients</span>
+            <span>Built-in art, uploads &amp; gradients</span>
           </figcaption>
         </figure>
         <figure class="shot">
           <div class="phone-frame">
-            <img src="/assets/screenshots/07_deck_stats.webp" alt="Commander deck statistics with mana curve chart and color breakdown" width="640" height="1342" loading="lazy" />
+            <img src="assets/screenshots/07_deck_stats.webp" alt="Commander deck statistics with mana curve chart and color breakdown" width="640" height="1422" loading="lazy" />
           </div>
           <figcaption>
             <strong>Decks &amp; Curve</strong>
@@ -314,11 +314,11 @@
             <li>Seamless automatic reconnection and uninterrupted post-match recap</li>
             <li>Shared room leaderboards and synced rematches</li>
           </ul>
-          <a class="spotlight-link" href="/multiplayer-sync/">Explore Multiplayer Sync &rarr;</a>
+          <a class="spotlight-link" href="multiplayer-sync/index.html">Explore Multiplayer Sync &rarr;</a>
         </div>
         <div class="spotlight-media">
           <div class="phone-frame phone-solo">
-            <img src="/assets/screenshots/05_mp_qr_lobby.webp" alt="AetherLife multiplayer lobby displaying the QR code invite and 6-digit room PIN" width="640" height="1342" loading="lazy" />
+            <img src="assets/screenshots/02_mp_live.webp" alt="Live 4-player synced multiplayer match where all four seats display built-in custom playmats, life totals, tokens, and tax" width="640" height="1422" loading="lazy" />
           </div>
         </div>
       </article>
@@ -333,11 +333,11 @@
             <li>Poison, energy, experience, treasure, clue, blood, and food tokens</li>
             <li>Automatic elimination at 21 commander damage or 0 life (plus 10 poison in multiplayer)</li>
           </ul>
-          <a class="spotlight-link" href="/commander-life-counter/">See Commander Features &rarr;</a>
+          <a class="spotlight-link" href="commander-life-counter/index.html">See Commander Features &rarr;</a>
         </div>
         <div class="spotlight-media">
           <div class="phone-frame phone-solo">
-            <img src="/assets/screenshots/04_commander_dmg.webp" alt="Commander damage dialog tracking Elena, Marcus, and Maya damage totals plus commander tax" width="640" height="1422" loading="lazy" />
+            <img src="assets/screenshots/04_commander_dmg.webp" alt="Commander damage dialog tracking Elena, Marcus, and Maya damage totals plus commander tax" width="640" height="1422" loading="lazy" />
           </div>
         </div>
       </article>
@@ -359,7 +359,7 @@
         <article class="card card-gold">
           <span class="card-label">Personalization</span>
           <h3>Custom MTG Card-Art Playmats &amp; Player Profiles</h3>
-          <p>Give every player seat its own identity. Search official Magic card art via Scryfall, upload your own artwork, or blend colors and gradients to match your commander — and save custom profiles for your regulars.</p>
+          <p>Give every player seat its own identity. Search MTG card artwork via Scryfall, upload your own artwork, or blend colors and gradients to match your commander — and save custom profiles for your regulars.</p>
         </article>
 
         <article class="card">
@@ -416,7 +416,7 @@
             </tr>
             <tr>
               <th scope="row">Custom Playmats &amp; Profiles</th>
-              <td>Personal uploaded artwork, official MTG card-art search via Scryfall, solid colors, custom gradients, and saved player profiles per seat.</td>
+              <td>Personal uploaded artwork, MTG card artwork via Scryfall, solid colors, custom gradients, and saved player profiles per seat.</td>
             </tr>
             <tr>
               <th scope="row">Dice &amp; Tabletop Tools</th>
@@ -459,7 +459,7 @@
         <article class="card card-gold">
           <span class="card-label">Optional Upgrades</span>
           <h3>Remove Ads (Android)</h3>
-          <p>Want a completely ad-free app? On Android (Google Play), an optional one-time Remove Ads purchase in Settings permanently removes ads on your Google Play account — no AetherLife login needed.</p>
+          <p>Want a completely ad-free app? On Android (Google Play), an optional one-time Remove Ads purchase in Settings permanently removes ads on your Google Play account — no AetherLife login needed. On iOS, AetherLife is free to use with light ads and no account required.</p>
         </article>
       </div>
     </section>
@@ -526,7 +526,7 @@
         </div>
       </details>
 
-      <p><a href="/faq/">View the full FAQ and v1.4.3 release changelog &rarr;</a></p>
+      <p><a href="faq/index.html">View the full FAQ and v1.4.3 release changelog &rarr;</a></p>
     </section>
 
     <section class="section callout callout-center" aria-labelledby="cta-heading">
@@ -559,12 +559,12 @@
     <div class="footer-inner">
       <nav aria-label="Footer">
         <ul class="footer-links">
-          <li><a href="/">Overview</a></li>
-          <li><a href="/multiplayer-sync/">Multiplayer Sync</a></li>
-          <li><a href="/commander-life-counter/">Commander (EDH)</a></li>
-          <li><a href="/faq/">FAQ &amp; Changelog</a></li>
-          <li><a href="/privacy_policy/">Privacy Policy</a></li>
-          <li><a href="/terms_of_service/">Terms of Service</a></li>
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="multiplayer-sync/index.html">Multiplayer Sync</a></li>
+          <li><a href="commander-life-counter/index.html">Commander (EDH)</a></li>
+          <li><a href="faq/index.html">FAQ &amp; Changelog</a></li>
+          <li><a href="privacy_policy/index.html">Privacy Policy</a></li>
+          <li><a href="terms_of_service/index.html">Terms of Service</a></li>
           <li><a href="mailto:contact@aetherlife.net">Support</a></li>
         </ul>
       </nav>
