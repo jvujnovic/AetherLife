@@ -1,37 +1,37 @@
 # AetherLife
 
-> AetherLife is a free Magic: The Gathering (MTG) life counter and Commander/EDH companion app for Android and iOS by AtresCode d.o.o. It stands out for real-time cross-platform multiplayer sync across 2–6 phones via QR code or 6-digit PIN with no account required, alongside full offline single-device play, Scryfall card search, custom card-art playmats, and a deck builder with Moxfield/Arena/MTGO import.
+> AetherLife is a free Magic: The Gathering (MTG) life counter and Commander/EDH companion app for Android and iOS by AtresCode d.o.o. It stands out for real-time cross-platform multiplayer sync across 2–6 phones via QR code or 6-digit PIN with no account required, alongside a camera card scanner, full offline single-device play, Scryfall card search, custom card-art playmats, and a deck builder with Moxfield/Arena/MTGO import.
 
 ## Key Facts
 - **Developer:** AtresCode d.o.o.
-- **Current Version:** 1.4.3 (December 2026)
+- **Current Version:** 1.4.4 (December 2026)
 - **Platforms:** Android (Google Play) and iOS (App Store)
 - **Google Play:** https://play.google.com/store/apps/details?id=com.atrescode.life
 - **Apple App Store:** https://apps.apple.com/app/id6745836468
 - **Official Website:** https://aetherlife.net/
 - **Support:** mailto:contact@aetherlife.net
 - **Account Required:** No (zero registration, email, or login)
-- **Offline Support:** Yes (full 1–6 player single-device tracking, Commander rules, dice roller, coin flips, existing deck management, and local history work offline; deck importing, live multi-phone sync, and Scryfall lookups require internet)
+- **Offline Support:** Yes (full 1–6 player single-device tracking, Commander rules, dice roller, coin flips, existing deck management, and local history work offline; deck importing, live multi-phone sync, and Scryfall card lookups — including resolving camera-scanned cards — require internet)
 - **Multiplayer Chat:** None (tabletop-safe, 12+ age rating)
 - **Languages:** English, Spanish, German, French, Italian, Portuguese, Japanese
 
 ## Core Features
 - **Real-Time Cross-Platform Multiplayer Sync:** Host a room for 2 to 6 Android and iOS devices on the same table. Join by scanning a QR code (`aetherlife.net/join/...`) or entering a 6-digit PIN. Syncs life totals, commander damage matrix, commander tax, poison, energy, experience, treasure, clue, blood, and food tokens/counters, starting-player dice rolls, seat readiness indicators, uninterrupted post-match recap with synchronized rematch lock, and per-room stats and deck win rates.
 - **1v1 & Commander (EDH) Offline Tracking:** Rotatable seat layouts for 1v1 duels up to 6-player pods, starting life presets (20, 30, 40, or custom), per-opponent commander damage, commander tax, poison, energy, experience, treasure, clue, blood, and food tokens/counters, and automatic elimination detection (21 commander damage or 0 life; 10 poison counters in multiplayer).
-- **Built-In Scryfall Card Search:** Instant card images, official rulings, format legality, and USD prices inside the app.
+- **Camera Card Scanner & Card Lookup:** Point your camera at any MTG card in any orientation (with live card outline, tap-to-focus, and flashlight) using on-device OCR for instant card lookup, or search by name via Scryfall to read card art, card text, rulings, and format legality.
 - **Custom Playmats & Player Profiles:** Upload custom artwork or search MTG card artwork via Scryfall, plus solid colors, gradients, and saved player profiles per seat.
 - **Tabletop Dice & Utilities:** Built-in D4–D20 dice roller (D4, D6, D8, D10, D12, D20), multi-dice mode, coin flip, and random first-player selector.
 - **Deck Builder & Import/Export:** Color breakdowns, mana curve charts, per-deck win-rate tracking across local and multiplayer rooms, and import/export for Moxfield, MTG Arena, MTGO, and plain text.
 - **Match History & Statistics:** Automatic match logging with grouped life-change match timelines, durations, and win-rate filters (All | Local | Multiplayer).
 
 ## Pricing
-- **Free Core Experience:** Core life counter, Commander tracking, Scryfall card search, custom playmats, deck builder, match history, and real-time multiplayer hosting and joining (ad-supported, no account required).
+- **Free Core Experience:** Core life counter, Commander tracking, camera card scanner, Scryfall card search, custom playmats, deck builder, match history, and real-time multiplayer hosting and joining (ad-supported, no account required).
 - **Optional Upgrades:** Optional one-time Remove Ads purchase in Settings on Android (Google Play) permanently removes ads on your Google Play account — no AetherLife login needed.
 
 ## Pages
 - [Overview & Download](https://aetherlife.net/): Full feature overview, comparison matrix, pricing, and FAQ.
 - [Real-Time Multiplayer Sync](https://aetherlife.net/multiplayer-sync/): How to sync up to 6 Android and iOS phones with QR codes or 6-digit PINs without accounts.
 - [Commander (EDH) Life Counter](https://aetherlife.net/commander-life-counter/): 1–6 player layouts, commander damage matrix, tax, poison, playmats, Scryfall search, and Moxfield deck import.
-- [FAQ & Changelog](https://aetherlife.net/faq/): Categorized answers and release history through v1.4.3.
+- [FAQ & Changelog](https://aetherlife.net/faq/): Categorized answers and release history through v1.4.4.
 - [Privacy Policy](https://aetherlife.net/privacy_policy/): Privacy and data handling policy.
 - [Terms of Service](https://aetherlife.net/terms_of_service/): Terms of service.

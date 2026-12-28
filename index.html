@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://aetherlife.net; style-src 'self'; base-uri 'self'; form-action 'none';" />
   <title>AetherLife — MTG Life Counter &amp; Real-Time Multiplayer Companion</title>
-  <meta name="description" content="AetherLife is a free MTG life counter and Commander/EDH companion for Android and iOS. Play offline (1–6 players) or sync 2–6 phones live via QR code or PIN with no account required." />
+  <meta name="description" content="AetherLife is a free MTG life counter and Commander/EDH companion for Android and iOS. Play offline (1–6 players), sync 2–6 phones live via QR or PIN, and scan cards with your camera — no account required." />
   <link rel="canonical" href="https://aetherlife.net/" />
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="stylesheet" href="styles.css" />
@@ -13,7 +13,7 @@
   <meta property="og:site_name" content="AetherLife" />
   <meta property="og:url" content="https://aetherlife.net/" />
   <meta property="og:title" content="AetherLife — MTG Life Counter &amp; Real-Time Multiplayer Companion" />
-  <meta property="og:description" content="Free Magic: The Gathering life counter for 1–6 players with real-time Android &amp; iOS QR multiplayer sync, offline mode, Commander damage tracking, Scryfall search, custom playmats, and decks." />
+  <meta property="og:description" content="Free Magic: The Gathering life counter for 1–6 players with real-time Android &amp; iOS QR multiplayer sync, camera card scanner, offline mode, Commander damage tracking, Scryfall search, custom playmats, and decks." />
   <meta property="og:image" content="https://aetherlife.net/assets/og-banner.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="AetherLife — MTG Life Counter &amp; Multiplayer Companion" />
@@ -29,7 +29,7 @@
     "applicationCategory": "GameApplication",
     "applicationSubCategory": "Tabletop Companion & Life Counter",
     "operatingSystem": "Android, iOS",
-    "softwareVersion": "1.4.3",
+    "softwareVersion": "1.4.4",
     "url": "https://aetherlife.net/",
     "downloadUrl": [
       "https://play.google.com/store/apps/details?id=com.atrescode.life",
@@ -40,7 +40,7 @@
       "https://apps.apple.com/app/id6745836468"
     ],
     "image": "https://aetherlife.net/assets/og-banner.png",
-    "description": "Free Magic: The Gathering (MTG) life counter and Commander/EDH companion for Android and iOS with real-time cross-platform multiplayer sync via QR code or 6-digit PIN, offline single-device play for 1–6 players, built-in Scryfall card lookup, custom playmats, deck builder with Moxfield/Arena/MTGO import, and automatic match history and win-rate statistics.",
+    "description": "Free Magic: The Gathering (MTG) life counter and Commander/EDH companion for Android and iOS with real-time cross-platform multiplayer sync via QR code or 6-digit PIN, camera card scanner, offline single-device play for 1–6 players, built-in Scryfall card lookup, custom playmats, deck builder with Moxfield/Arena/MTGO import, and automatic match history and win-rate statistics.",
     "offers": {
       "@type": "Offer",
       "price": "0",
@@ -59,7 +59,8 @@
       "Offline single-device MTG life counter with rotatable seat layouts for 1v1 duels up to 6-player pods",
       "Commander (EDH) damage matrix, commander tax, poison, energy, experience, treasure, clue, blood, and food tokens/counters",
       "Automatic elimination detection at 21 commander damage or 0 life (plus 10 poison counters in multiplayer)",
-      "Built-in Scryfall card search with card images, rulings, format legality, and USD prices",
+      "Camera card scanner with on-device OCR (any orientation, flashlight, live card outline) for instant card lookup",
+      "Built-in Scryfall card search with card images, rulings, and format legality",
       "Custom playmats and player profiles using uploaded artwork, MTG card artwork via Scryfall, colors, or gradients",
       "Tabletop utilities: D4–D20 dice roller (D4, D6, D8, D10, D12, D20), multi-dice mode, coin flip, and random first-player selector",
       "Deck builder with color distribution, mana curve charts, and Moxfield/MTG Arena/MTGO/plain text import and export",
@@ -109,7 +110,7 @@
         "name": "Does AetherLife work offline without an internet connection?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Single-device play for 1 to 6 players, Commander damage tracking, counters, dice rolls, coin flips, existing deck management, and local match history all work completely offline. An internet connection is only needed for real-time multi-phone sync, decklist importing, and live Scryfall card or card-art lookups."
+          "text": "Yes. Single-device play for 1 to 6 players, Commander damage tracking, counters, dice rolls, coin flips, existing deck management, and local match history all work completely offline. An internet connection is only needed for real-time multi-phone sync, decklist importing, and live Scryfall card lookups (including resolving camera-scanned cards)."
         }
       },
       {
@@ -133,7 +134,7 @@
         "name": "Is AetherLife free? How does pricing work?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. AetherLife is free to download and use — core life tracking, Commander tools, Scryfall card search, deck building, and real-time multiplayer hosting and joining are all included with banner or occasional interstitial ads and no account required. Optional upgrades (such as a one-time Remove Ads purchase on Android Google Play) are available in Settings."
+          "text": "Yes. AetherLife is free to download and use — core life tracking, Commander tools, camera card scanner, Scryfall card search, deck building, and real-time multiplayer hosting and joining are all included with banner or occasional interstitial ads and no account required. Optional upgrades (such as a one-time Remove Ads purchase on Android Google Play) are available in Settings."
         }
       },
       {
@@ -179,7 +180,7 @@
   <main id="main-content" tabindex="-1">
     <section class="hero hero-split" aria-labelledby="hero-title">
       <div>
-        <span class="eyebrow">MTG Life Counter &bull; v1.4.3</span>
+        <span class="eyebrow">MTG Life Counter &bull; v1.4.4</span>
         <h1 id="hero-title">Track Every MTG Game — Offline or Synced Live</h1>
         <p class="hero-subtitle">
           AetherLife is a clean, modern Magic: The Gathering life counter built for 1v1 duels and Commander (EDH) pods on Android and iOS. Share one phone offline, or sync 2–6 phones live via QR code or 6-digit PIN — with no account required.
@@ -262,20 +263,20 @@
         </figure>
         <figure class="shot">
           <div class="phone-frame">
-            <img src="assets/screenshots/03_scryfall_card.webp" alt="Built-in Scryfall card lookup showing Rhystic Study art and official rulings" width="640" height="1422" loading="lazy" />
+            <img src="assets/screenshots/04_card_scanner.webp" alt="AetherLife camera card scanner highlighting Rhystic Study in any orientation with live card outline detection and shutter button" width="640" height="1422" loading="lazy" />
           </div>
           <figcaption>
-            <strong>Scryfall Lookup</strong>
-            <span>Rulings &amp; prices via Scryfall</span>
+            <strong>Card Scanner</strong>
+            <span>Instant card lookup</span>
           </figcaption>
         </figure>
         <figure class="shot">
           <div class="phone-frame">
-            <img src="assets/screenshots/04_commander_dmg.webp" alt="Commander damage and tax dialog tracking incoming damage from each opponent" width="640" height="1422" loading="lazy" />
+            <img src="assets/screenshots/03_scryfall_card.webp" alt="Built-in Scryfall card lookup showing Rhystic Study art and official rulings" width="640" height="1422" loading="lazy" />
           </div>
           <figcaption>
-            <strong>Commander Damage</strong>
-            <span>Per-opponent &amp; tax tracking</span>
+            <strong>Card Lookup</strong>
+            <span>Text &amp; rulings via Scryfall</span>
           </figcaption>
         </figure>
         <figure class="shot">
@@ -351,9 +352,9 @@
 
       <div class="bento-5">
         <article class="card">
-          <span class="card-label card-label-teal">Powered by Scryfall</span>
-          <h3>Built-In Card Search, Rulings &amp; Prices</h3>
-          <p>Resolve rules questions mid-turn without leaving your life counter. Look up any Magic card to view high-res card art and text, official rulings, format legality, and USD prices directly inside AetherLife.</p>
+          <span class="card-label card-label-teal">Camera OCR &bull; Scryfall</span>
+          <h3>Camera Card Scanner &amp; Lookup</h3>
+          <p>Point your camera at any Magic card in any orientation (with live card outline, tap-to-focus, and flashlight) for instant card lookup, or search by name via Scryfall to read card text, rulings, and format legality without leaving your game.</p>
         </article>
 
         <article class="card card-gold">
@@ -390,7 +391,7 @@
 
       <div class="table-wrap" tabindex="0" role="region" aria-labelledby="cap-caption">
         <table>
-          <caption id="cap-caption">Key capabilities and requirements for AetherLife v1.4.3</caption>
+          <caption id="cap-caption">Key capabilities and requirements for AetherLife v1.4.4</caption>
           <thead>
             <tr>
               <th scope="col">Capability</th>
@@ -411,8 +412,8 @@
               <td>Per-opponent commander damage matrix, commander tax, poison, energy, experience, treasure, clue, blood, and food tokens/counters, plus auto-elimination (21 commander damage or 0 life; 10 poison in multiplayer).</td>
             </tr>
             <tr>
-              <th scope="row">Built-In Card Search</th>
-              <td>In-app Scryfall lookup for card images, rulings, format legality, and USD prices without switching apps.</td>
+              <th scope="row">Card Scanner &amp; Search</th>
+              <td>Live camera card scanner (any orientation, flashlight, on-device OCR) for instant card lookup, plus Scryfall search for card images, rulings, and format legality.</td>
             </tr>
             <tr>
               <th scope="row">Custom Playmats &amp; Profiles</th>
@@ -446,14 +447,14 @@
     <section class="section" aria-labelledby="pricing-heading">
       <div class="section-intro">
         <h2 id="pricing-heading">Free to Use, Optional Upgrades</h2>
-        <p>Every core feature — offline tracking, Commander tools, Scryfall lookup, custom playmats, deck building, and multiplayer hosting and joining — is free to use with no account required.</p>
+        <p>Every core feature — offline tracking, Commander tools, camera card scanner, Scryfall lookup, custom playmats, deck building, and multiplayer hosting and joining — is free to use with no account required.</p>
       </div>
 
       <div class="grid-2">
         <article class="card">
           <span class="card-label">Included</span>
           <h3>Free Core Experience</h3>
-          <p>Download and play immediately with no account required. Includes 1–6 player offline life tracking, Commander damage &amp; tax, custom playmats, Scryfall search, Deck Builder, match history, and real-time multiplayer hosting and joining. Supported by light ads.</p>
+          <p>Download and play immediately with no account required. Includes 1–6 player offline life tracking, Commander damage &amp; tax, custom playmats, camera card scanner, Scryfall search, Deck Builder, match history, and real-time multiplayer hosting and joining. Supported by light ads.</p>
         </article>
 
         <article class="card card-gold">
@@ -487,7 +488,7 @@
       <details>
         <summary>Does AetherLife work offline without an internet connection?</summary>
         <div class="faq-answer">
-          <p>Yes. Single-device play for 1 to 6 players, Commander damage tracking, counters, dice rolls, coin flips, existing deck management, and local match history all work completely offline. An internet connection is only needed for real-time multi-phone sync, decklist importing, and live Scryfall card or card-art lookups.</p>
+          <p>Yes. Single-device play for 1 to 6 players, Commander damage tracking, counters, dice rolls, coin flips, existing deck management, and local match history all work completely offline. An internet connection is only needed for real-time multi-phone sync, decklist importing, and live Scryfall card lookups (including resolving camera-scanned cards).</p>
         </div>
       </details>
 
@@ -508,7 +509,7 @@
       <details>
         <summary>Is AetherLife free? How does pricing work?</summary>
         <div class="faq-answer">
-          <p>Yes. AetherLife is free to download and use — core life tracking, Commander tools, Scryfall card search, deck building, and real-time multiplayer hosting and joining are all included with banner or occasional interstitial ads and no account required. Optional upgrades (such as a one-time Remove Ads purchase on Android Google Play) are available in Settings.</p>
+          <p>Yes. AetherLife is free to download and use — core life tracking, Commander tools, camera card scanner, Scryfall card search, deck building, and real-time multiplayer hosting and joining are all included with banner or occasional interstitial ads and no account required. Optional upgrades (such as a one-time Remove Ads purchase on Android Google Play) are available in Settings.</p>
         </div>
       </details>
 
@@ -526,7 +527,7 @@
         </div>
       </details>
 
-      <p><a href="faq/index.html">View the full FAQ and v1.4.3 release changelog &rarr;</a></p>
+      <p><a href="faq/index.html">View the full FAQ and v1.4.4 release changelog &rarr;</a></p>
     </section>
 
     <section class="section callout callout-center" aria-labelledby="cta-heading">

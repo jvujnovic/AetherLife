@@ -13,7 +13,7 @@
   <meta property="og:site_name" content="AetherLife" />
   <meta property="og:url" content="https://aetherlife.net/faq/" />
   <meta property="og:title" content="FAQ &amp; Changelog | AetherLife MTG Life Counter" />
-  <meta property="og:description" content="Answers on offline mode, cross-platform multiplayer sync, Commander tracking, Moxfield imports, pricing, and the v1.4.3 changelog." />
+  <meta property="og:description" content="Answers on offline mode, cross-platform multiplayer sync, Commander tracking, camera card scanner, Moxfield imports, pricing, and the v1.4.4 changelog." />
   <meta property="og:image" content="https://aetherlife.net/assets/og-banner.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="FAQ &amp; Changelog | AetherLife MTG Life Counter" />
@@ -37,7 +37,7 @@
         "name": "Does AetherLife work completely offline?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. All core single-device features — 1–6 player life tracking, commander damage, tax, poison, dice rolls, coin flips, existing deck management, and local match history — work without internet access. Connectivity is only used for live multi-phone sync, decklist importing, and Scryfall card searches (card art, rulings, legality, and USD prices) or card-art lookups."
+          "text": "Yes. All core single-device features — 1–6 player life tracking, commander damage, tax, poison, dice rolls, coin flips, existing deck management, and local match history — work without internet access. Connectivity is only used for live multi-phone sync, decklist importing, and Scryfall card lookups (search, card-art lookups, and resolving camera-scanned cards)."
         }
       },
       {
@@ -133,7 +133,7 @@
         <span class="eyebrow">Support &amp; Release Notes &bull; Dec 2026</span>
         <h1 id="faq-hero-title">Frequently Asked Questions &amp; Changelog</h1>
         <p class="hero-subtitle">
-          Detailed answers about AetherLife's offline mode, real-time multiplayer sync, Commander features, deck imports, pricing, privacy, and recent releases through v1.4.3.
+          Detailed answers about AetherLife's offline mode, real-time multiplayer sync, camera card scanner, Commander features, deck imports, pricing, privacy, and recent releases through v1.4.4.
         </p>
       </div>
     </section>
@@ -151,7 +151,7 @@
       <details>
         <summary>Does AetherLife work completely offline?</summary>
         <div class="faq-answer">
-          <p>Yes. All core single-device features — 1–6 player life tracking, commander damage, tax, poison, dice rolls, coin flips, existing deck management, and local match history — work without internet access. Connectivity is only used for live multi-phone sync, decklist importing, and Scryfall card searches (card art, rulings, legality, and USD prices) or card-art lookups.</p>
+          <p>Yes. All core single-device features — 1–6 player life tracking, commander damage, tax, poison, dice rolls, coin flips, existing deck management, and local match history — work without internet access. Connectivity is only used for live multi-phone sync, decklist importing, and Scryfall card lookups (search, card-art lookups, and resolving camera-scanned cards).</p>
         </div>
       </details>
 
@@ -223,17 +223,14 @@
 
       <div class="changelog-list">
         <article class="card card-gold">
-          <div class="changelog-meta">v1.4.3 &bull; December 2026 (cumulative updates since v1.4.0)</div>
-          <h3>Multiplayer Polish, Threat Indicators &amp; Match Timelines</h3>
+          <div class="changelog-meta">v1.4.4 &bull; December 2026</div>
+          <h3>Camera Card Scanner, Match Over Redesign &amp; Tabletop Polish</h3>
           <ul>
-            <li>Incoming commander damage badges right on your board, plus larger opponent stats, tokens, and a clearer threat bar.</li>
-            <li>Random first-player selection directly from the dice screen and instant 6-digit PIN entry when joining a room.</li>
-            <li>Seamless automatic reconnection when switching apps and improved battery efficiency in multiplayer lobbies.</li>
-            <li>Direct <strong>Play on Separate Phones</strong> (<em>Online Pod</em>) launch from the New Game screen with pre-filled player count and starting life.</li>
-            <li>Lobby seat setup (Player, Playmat, Deck) with Scryfall card-art playmat sync and mid-game deck switching.</li>
-            <li>Automatic multiplayer match saving with shared room leaderboards, per-deck win rates, and global <strong>All | Local | Multiplayer</strong> filters in History and Statistics.</li>
-            <li>Uninterrupted post-match recap, synchronized rematch readiness lock, and grouped live match timelines.</li>
-            <li>Smaller playmat image storage on Android, smoother device backup support, enhanced offline match saving, and refined translations across 7 languages.</li>
+            <li><strong>Camera Card Scanner:</strong> Point your camera at any MTG card in any orientation (with live card outline, tap-to-focus, and flashlight) for instant card lookup right at the table.</li>
+            <li>Redesigned Match Over screen with Pod Score and match highlights.</li>
+            <li>Incoming Commander damage now appears directly on your board, alongside larger, clearer opponent stat counters and an improved threat bar.</li>
+            <li>Auto-focused PIN input for faster multiplayer room joining and a brief lethal-damage delay to prevent accidental knockouts.</li>
+            <li>Bug fixes and polish: resolved room creation errors after returning from background, plus fixes for the dice screen random-player roll, screen spacing, and tab navigation.</li>
           </ul>
         </article>
 
